@@ -1,0 +1,10 @@
+PyInstaller
+pygame
+accessible-output2
+pyperclip
+pycryptodomex
+wmi
+wxPython
+numpy
+keyboard
+beautifulsoup4
