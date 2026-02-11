@@ -95,7 +95,7 @@ def connect(thing=""):
   connected=True
   speak("connecting. Please wait")
   v.s.setblocking(1)
-  host="91.232.103.194"
+  host="10000"
 #  host="localhost"
 
   if v.beta==False:
