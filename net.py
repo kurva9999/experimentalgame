@@ -96,7 +96,7 @@ def connect(thing=""):
   speak("connecting. Please wait")
   v.s.setblocking(1)
   host="10000"
-#  host="localhost"
+  host="0.0.0.0"
 
   if v.beta==False:
    thread = Thread(target=connect_to_server, args=(host, 3030))
